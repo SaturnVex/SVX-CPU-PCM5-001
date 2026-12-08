@@ -68,10 +68,6 @@ Download the [STEP model](cad/SVX_CPU_PCM5_001.step) for mechanical integration.
 
 You can alternatively use **Code → Download ZIP** in GitHub to download the repository.
 
-## Where to Buy
-
-For availability, pricing and purchase inquiries, contact **[support@saturnvex.com](mailto:support@saturnvex.com)**.
-
 ## Notes
 
 - The PDFs describe specific test setups and expected results, not a blanket certification claim.
@@ -80,4 +76,4 @@ For availability, pricing and purchase inquiries, contact **[support@saturnvex.c
 - All header I/O is 3.3 V logic. Connect cameras, sensors and cables only with the board powered off.
 
 ---
-© 2026 **SaturnVex™** · [www.saturnvex.com](https://www.saturnvex.com) · support@saturnvex.com
+© 2026 **SaturnVex™** · [www.saturnvex.com](https://www.saturnvex.com)
